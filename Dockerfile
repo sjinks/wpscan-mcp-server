@@ -1,4 +1,4 @@
-FROM dhi.io/bun:1-alpine3.23-dev@sha256:6ef3f818c7c7daca3ceda662417afbb26de861258876e1b11eda0a65bc8edb21 AS build
+FROM dhi.io/bun:1-alpine3.23-dev@sha256:2aaaf2ee6a9bfba934e620165c0924230c578df002c1ccc16f150b77a3612092 AS build
 
 WORKDIR /app
 COPY package.json bun.lock ./
